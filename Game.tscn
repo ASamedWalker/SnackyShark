@@ -1,0 +1,363 @@
+[gd_scene load_steps=46 format=3 uid="uid://btk8xubpe4p3n"]
+
+[ext_resource type="Script" uid="uid://cdd0y2rjfjfwh" path="res://Game.gd" id="1_0hdmr"]
+[ext_resource type="PackedScene" uid="uid://c4xkqb5n7qj8p" path="res://Player.tscn" id="2_8k5vw"]
+[ext_resource type="PackedScene" uid="uid://b8naptjembodp" path="res://Collectible.tscn" id="3_u44n3"]
+[ext_resource type="Texture2D" uid="uid://d1oxk13ofrvgk" path="res://assets/background_terrain.png" id="4_bg_terrain"]
+[ext_resource type="Texture2D" uid="uid://bnaur5b7awvom" path="res://assets/background_seaweed_a.png" id="5_seaweed_a"]
+[ext_resource type="Texture2D" uid="uid://duuigbwifvjau" path="res://assets/background_seaweed_b.png" id="6_seaweed_b"]
+[ext_resource type="Texture2D" uid="uid://bq1aglvcvr5p5" path="res://assets/background_rock_a.png" id="7_rock_a"]
+[ext_resource type="Texture2D" uid="uid://diw2n4mn2uvay" path="res://assets/background_seaweed_c.png" id="8_seaweed_c"]
+[ext_resource type="Texture2D" uid="uid://bak6lripwlybk" path="res://assets/background_seaweed_d.png" id="9_seaweed_d"]
+[ext_resource type="Texture2D" uid="uid://q2rihvymql25" path="res://assets/seaweed_green_a.png" id="10_seaweed_green_a"]
+[ext_resource type="Texture2D" uid="uid://m7agnk5sl4nr" path="res://assets/seaweed_pink_a.png" id="11_seaweed_pink_a"]
+[ext_resource type="Texture2D" uid="uid://cbnrqixusi1ps" path="res://assets/rock_a.png" id="12_rock_a"]
+[ext_resource type="Texture2D" uid="uid://do1sqtir0c2v" path="res://assets/rock_b.png" id="13_rock_b"]
+[ext_resource type="Texture2D" uid="uid://cr5e326y3p31f" path="res://assets/terrain_sand_top_a.png" id="14_sand_top"]
+[ext_resource type="Texture2D" uid="uid://naiuq8cjgjwm" path="res://assets/bubble_a.png" id="15_bubble_a"]
+[ext_resource type="Texture2D" uid="uid://b7rvw4we4sy2i" path="res://assets/bubble_b.png" id="16_bubble_b"]
+[ext_resource type="Texture2D" uid="uid://dibuxp7qehlg" path="res://assets/bubble_c.png" id="17_bubble_c"]
+[ext_resource type="Texture2D" uid="uid://ca1gnos6bncen" path="res://assets/background_seaweed_e.png" id="18_seaweed_e"]
+[ext_resource type="Texture2D" uid="uid://fx24osuttkvg" path="res://assets/background_seaweed_f.png" id="19_seaweed_f"]
+[ext_resource type="Texture2D" uid="uid://crisn3f6d04wl" path="res://assets/background_seaweed_g.png" id="20_seaweed_g"]
+[ext_resource type="Texture2D" uid="uid://bb1aofgg43h03" path="res://assets/background_seaweed_h.png" id="21_seaweed_h"]
+[ext_resource type="Texture2D" uid="uid://bk2t2xpnccxhu" path="res://assets/seaweed_green_b.png" id="22_seaweed_green_b"]
+[ext_resource type="Texture2D" uid="uid://bv0aifo81k2w0" path="res://assets/seaweed_green_c.png" id="23_seaweed_green_c"]
+[ext_resource type="Texture2D" uid="uid://c5qiuwl6dj8t7" path="res://assets/seaweed_green_d.png" id="24_seaweed_green_d"]
+[ext_resource type="Texture2D" uid="uid://bqmn7qmavbb40" path="res://assets/seaweed_orange_a.png" id="25_seaweed_orange_a"]
+[ext_resource type="Texture2D" uid="uid://sk4x87pmmbk" path="res://assets/seaweed_orange_b.png" id="26_seaweed_orange_b"]
+[ext_resource type="Texture2D" uid="uid://b2mfc2ovblqe5" path="res://assets/seaweed_pink_b.png" id="27_seaweed_pink_b"]
+[ext_resource type="Texture2D" uid="uid://cjmef8made27h" path="res://assets/seaweed_pink_c.png" id="28_seaweed_pink_c"]
+[ext_resource type="Texture2D" uid="uid://csde65wj232c4" path="res://assets/seaweed_pink_d.png" id="29_seaweed_pink_d"]
+[ext_resource type="Texture2D" uid="uid://dtttqxhxh4j6a" path="res://assets/seaweed_grass_a.png" id="30_seaweed_grass_a"]
+[ext_resource type="Texture2D" uid="uid://7d5c8afdcgtt" path="res://assets/seaweed_grass_b.png" id="31_seaweed_grass_b"]
+[ext_resource type="Texture2D" uid="uid://x2ft2thiwfdo" path="res://assets/terrain_sand_top_b.png" id="32_sand_top_b"]
+[ext_resource type="Texture2D" uid="uid://b37dkh7k4o6gr" path="res://assets/terrain_sand_top_c.png" id="33_sand_top_c"]
+[ext_resource type="Texture2D" uid="uid://b61tx3ttu3haq" path="res://assets/background_rock_b.png" id="34_bg_rock_b"]
+[ext_resource type="Script" uid="uid://dhtep6hgsl1dx" path="res://BubbleAnimation.gd" id="35_bubble_script"]
+[ext_resource type="Texture2D" uid="uid://citc1cam5ae83" path="res://assets/terrain_sand_a.png" id="36_sand_base_a"]
+[ext_resource type="Texture2D" uid="uid://j7f1cmyb67yn" path="res://assets/terrain_sand_b.png" id="37_sand_base_b"]
+[ext_resource type="Texture2D" uid="uid://bl66wedkbiviv" path="res://assets/terrain_sand_c.png" id="38_sand_base_c"]
+[ext_resource type="Texture2D" uid="uid://doqhhii0gusrm" path="res://assets/terrain_sand_d.png" id="39_sand_base_d"]
+[ext_resource type="Texture2D" uid="uid://cms07ihr7x44l" path="res://assets/rock_a_outline.png" id="52_rock_outline"]
+[ext_resource type="Script" uid="uid://q6kkufydji63" path="res://HUDScore.gd" id="53_hud_score_script"]
+[ext_resource type="Script" uid="uid://bx0dyqtfbyo3w" path="res://SoundManager.gd" id="54_sound_manager"]
+[ext_resource type="Script" uid="uid://buy6qdj7dl25r" path="res://GameManager.gd" id="55_game_manager"]
+[ext_resource type="Script" uid="uid://dqjlrg5ty1tqi" path="res://LivesHUD.gd" id="56_lives_hud"]
+[ext_resource type="Script" uid="uid://dpry30rf4wbe6" path="res://GameOverScreen.gd" id="57_game_over_screen"]
+
+[node name="Game" type="Node2D"]
+script = ExtResource("1_0hdmr")
+
+[node name="Background" type="Node2D" parent="."]
+
+[node name="FarBackground" type="Node2D" parent="Background"]
+
+[node name="MainTerrain" type="Sprite2D" parent="Background/FarBackground"]
+position = Vector2(240, 427)
+texture = ExtResource("4_bg_terrain")
+
+[node name="MainTerrain2" type="Sprite2D" parent="Background/FarBackground"]
+position = Vector2(720, 427)
+texture = ExtResource("4_bg_terrain")
+
+[node name="MidBackground" type="Node2D" parent="Background"]
+
+[node name="SeaweedForest" type="Node2D" parent="Background/MidBackground"]
+
+[node name="SeaweedA" type="Sprite2D" parent="Background/MidBackground/SeaweedForest"]
+position = Vector2(100, 650)
+texture = ExtResource("5_seaweed_a")
+
+[node name="SeaweedB" type="Sprite2D" parent="Background/MidBackground/SeaweedForest"]
+position = Vector2(200, 630)
+texture = ExtResource("6_seaweed_b")
+
+[node name="SeaweedC" type="Sprite2D" parent="Background/MidBackground/SeaweedForest"]
+position = Vector2(300, 640)
+texture = ExtResource("8_seaweed_c")
+
+[node name="SeaweedD" type="Sprite2D" parent="Background/MidBackground/SeaweedForest"]
+position = Vector2(450, 620)
+texture = ExtResource("9_seaweed_d")
+
+[node name="SeaweedGreenA" type="Sprite2D" parent="Background/MidBackground/SeaweedForest"]
+position = Vector2(150, 700)
+texture = ExtResource("10_seaweed_green_a")
+
+[node name="SeaweedPinkA" type="Sprite2D" parent="Background/MidBackground/SeaweedForest"]
+position = Vector2(380, 680)
+texture = ExtResource("11_seaweed_pink_a")
+
+[node name="SeaweedE" type="Sprite2D" parent="Background/MidBackground/SeaweedForest"]
+position = Vector2(520, 640)
+texture = ExtResource("18_seaweed_e")
+
+[node name="SeaweedF" type="Sprite2D" parent="Background/MidBackground/SeaweedForest"]
+position = Vector2(80, 660)
+texture = ExtResource("19_seaweed_f")
+
+[node name="SeaweedG" type="Sprite2D" parent="Background/MidBackground/SeaweedForest"]
+position = Vector2(350, 710)
+texture = ExtResource("20_seaweed_g")
+
+[node name="SeaweedH" type="Sprite2D" parent="Background/MidBackground/SeaweedForest"]
+position = Vector2(480, 690)
+texture = ExtResource("21_seaweed_h")
+
+[node name="SeaweedGreenB" type="Sprite2D" parent="Background/MidBackground/SeaweedForest"]
+position = Vector2(250, 720)
+texture = ExtResource("22_seaweed_green_b")
+
+[node name="SeaweedGreenC" type="Sprite2D" parent="Background/MidBackground/SeaweedForest"]
+position = Vector2(420, 750)
+texture = ExtResource("23_seaweed_green_c")
+
+[node name="SeaweedGreenD" type="Sprite2D" parent="Background/MidBackground/SeaweedForest"]
+position = Vector2(180, 680)
+texture = ExtResource("24_seaweed_green_d")
+
+[node name="SeaweedOrangeA" type="Sprite2D" parent="Background/MidBackground/SeaweedForest"]
+position = Vector2(320, 730)
+texture = ExtResource("25_seaweed_orange_a")
+
+[node name="SeaweedOrangeB" type="Sprite2D" parent="Background/MidBackground/SeaweedForest"]
+position = Vector2(120, 740)
+texture = ExtResource("26_seaweed_orange_b")
+
+[node name="SeaweedPinkB" type="Sprite2D" parent="Background/MidBackground/SeaweedForest"]
+position = Vector2(380, 760)
+texture = ExtResource("27_seaweed_pink_b")
+
+[node name="SeaweedPinkC" type="Sprite2D" parent="Background/MidBackground/SeaweedForest"]
+position = Vector2(450, 780)
+texture = ExtResource("28_seaweed_pink_c")
+
+[node name="SeaweedPinkD" type="Sprite2D" parent="Background/MidBackground/SeaweedForest"]
+position = Vector2(280, 770)
+texture = ExtResource("29_seaweed_pink_d")
+
+[node name="SeaweedGrassA" type="Sprite2D" parent="Background/MidBackground/SeaweedForest"]
+position = Vector2(220, 790)
+texture = ExtResource("30_seaweed_grass_a")
+
+[node name="SeaweedGrassB" type="Sprite2D" parent="Background/MidBackground/SeaweedForest"]
+position = Vector2(360, 800)
+texture = ExtResource("31_seaweed_grass_b")
+
+[node name="OceanFloor" type="Node2D" parent="Background"]
+
+[node name="SandTop1" type="Sprite2D" parent="Background/OceanFloor"]
+position = Vector2(40, 800)
+texture = ExtResource("14_sand_top")
+
+[node name="SandTop2" type="Sprite2D" parent="Background/OceanFloor"]
+position = Vector2(120, 800)
+texture = ExtResource("32_sand_top_b")
+
+[node name="SandTop3" type="Sprite2D" parent="Background/OceanFloor"]
+position = Vector2(200, 800)
+texture = ExtResource("33_sand_top_c")
+
+[node name="SandTop4" type="Sprite2D" parent="Background/OceanFloor"]
+position = Vector2(280, 800)
+texture = ExtResource("14_sand_top")
+
+[node name="SandTop5" type="Sprite2D" parent="Background/OceanFloor"]
+position = Vector2(360, 800)
+texture = ExtResource("32_sand_top_b")
+
+[node name="SandTop6" type="Sprite2D" parent="Background/OceanFloor"]
+position = Vector2(440, 800)
+texture = ExtResource("33_sand_top_c")
+
+[node name="SandTop7" type="Sprite2D" parent="Background/OceanFloor"]
+position = Vector2(520, 800)
+texture = ExtResource("14_sand_top")
+
+[node name="SandTop8" type="Sprite2D" parent="Background/OceanFloor"]
+position = Vector2(600, 800)
+texture = ExtResource("32_sand_top_b")
+
+[node name="SandTop9" type="Sprite2D" parent="Background/OceanFloor"]
+position = Vector2(680, 800)
+texture = ExtResource("33_sand_top_c")
+
+[node name="SandBase1" type="Sprite2D" parent="Background/OceanFloor"]
+position = Vector2(80, 880)
+texture = ExtResource("36_sand_base_a")
+
+[node name="SandBase2" type="Sprite2D" parent="Background/OceanFloor"]
+position = Vector2(240, 880)
+texture = ExtResource("37_sand_base_b")
+
+[node name="SandBase3" type="Sprite2D" parent="Background/OceanFloor"]
+position = Vector2(400, 880)
+texture = ExtResource("38_sand_base_c")
+
+[node name="SandBase4" type="Sprite2D" parent="Background/OceanFloor"]
+position = Vector2(560, 880)
+texture = ExtResource("39_sand_base_d")
+
+[node name="RockFormations" type="Node2D" parent="Background"]
+
+[node name="RockAShadow" type="Sprite2D" parent="Background/RockFormations"]
+modulate = Color(0, 0, 0, 0.3)
+z_index = -1
+position = Vector2(323, 753)
+texture = ExtResource("52_rock_outline")
+
+[node name="RockA" type="Sprite2D" parent="Background/RockFormations"]
+position = Vector2(320, 750)
+texture = ExtResource("12_rock_a")
+
+[node name="RockBShadow" type="Sprite2D" parent="Background/RockFormations"]
+modulate = Color(0, 0, 0, 0.3)
+z_index = -1
+position = Vector2(183, 723)
+texture = ExtResource("13_rock_b")
+
+[node name="RockB" type="Sprite2D" parent="Background/RockFormations"]
+position = Vector2(180, 720)
+texture = ExtResource("13_rock_b")
+
+[node name="BackgroundRockA" type="Sprite2D" parent="Background/RockFormations"]
+position = Vector2(450, 700)
+texture = ExtResource("7_rock_a")
+
+[node name="BackgroundRockB" type="Sprite2D" parent="Background/RockFormations"]
+position = Vector2(50, 680)
+texture = ExtResource("34_bg_rock_b")
+
+[node name="Atmosphere" type="Node2D" parent="Background"]
+
+[node name="Bubble1" type="Sprite2D" parent="Background/Atmosphere"]
+position = Vector2(100, 200)
+texture = ExtResource("15_bubble_a")
+script = ExtResource("35_bubble_script")
+
+[node name="Bubble2" type="Sprite2D" parent="Background/Atmosphere"]
+position = Vector2(350, 150)
+texture = ExtResource("15_bubble_a")
+script = ExtResource("35_bubble_script")
+
+[node name="Bubble3" type="Sprite2D" parent="Background/Atmosphere"]
+position = Vector2(200, 300)
+texture = ExtResource("15_bubble_a")
+script = ExtResource("35_bubble_script")
+
+[node name="Bubble4" type="Sprite2D" parent="Background/Atmosphere"]
+position = Vector2(450, 250)
+texture = ExtResource("16_bubble_b")
+script = ExtResource("35_bubble_script")
+
+[node name="Bubble5" type="Sprite2D" parent="Background/Atmosphere"]
+position = Vector2(80, 400)
+texture = ExtResource("17_bubble_c")
+script = ExtResource("35_bubble_script")
+
+[node name="Bubble6" type="Sprite2D" parent="Background/Atmosphere"]
+position = Vector2(280, 180)
+texture = ExtResource("15_bubble_a")
+script = ExtResource("35_bubble_script")
+
+[node name="Bubble7" type="Sprite2D" parent="Background/Atmosphere"]
+position = Vector2(380, 350)
+texture = ExtResource("16_bubble_b")
+script = ExtResource("35_bubble_script")
+
+[node name="Bubble8" type="Sprite2D" parent="Background/Atmosphere"]
+position = Vector2(150, 500)
+texture = ExtResource("17_bubble_c")
+script = ExtResource("35_bubble_script")
+
+[node name="Bubble9" type="Sprite2D" parent="Background/Atmosphere"]
+position = Vector2(320, 450)
+texture = ExtResource("15_bubble_a")
+script = ExtResource("35_bubble_script")
+
+[node name="Bubble10" type="Sprite2D" parent="Background/Atmosphere"]
+position = Vector2(60, 600)
+texture = ExtResource("16_bubble_b")
+script = ExtResource("35_bubble_script")
+
+[node name="Bubble11" type="Sprite2D" parent="Background/Atmosphere"]
+position = Vector2(420, 550)
+texture = ExtResource("17_bubble_c")
+script = ExtResource("35_bubble_script")
+
+[node name="Bubble12" type="Sprite2D" parent="Background/Atmosphere"]
+position = Vector2(180, 650)
+texture = ExtResource("15_bubble_a")
+script = ExtResource("35_bubble_script")
+
+[node name="Bubble13" type="Sprite2D" parent="Background/Atmosphere"]
+position = Vector2(360, 600)
+texture = ExtResource("16_bubble_b")
+script = ExtResource("35_bubble_script")
+
+[node name="Bubble14" type="Sprite2D" parent="Background/Atmosphere"]
+position = Vector2(500, 400)
+texture = ExtResource("17_bubble_c")
+script = ExtResource("35_bubble_script")
+
+[node name="Bubble15" type="Sprite2D" parent="Background/Atmosphere"]
+position = Vector2(120, 350)
+texture = ExtResource("15_bubble_a")
+script = ExtResource("35_bubble_script")
+
+[node name="Player" parent="." instance=ExtResource("2_8k5vw")]
+position = Vector2(100, 427)
+
+[node name="Obstacles" type="Node2D" parent="."]
+
+[node name="Collectible" parent="." instance=ExtResource("3_u44n3")]
+position = Vector2(400, 427)
+type = "blue_fish"
+points = 25
+
+[node name="ObstacleTimer" type="Timer" parent="."]
+wait_time = 1.5
+autostart = true
+
+[node name="CollectibleTimer" type="Timer" parent="."]
+wait_time = 3.0
+autostart = true
+
+[node name="PowerUpTimer" type="Timer" parent="."]
+wait_time = 5.0
+autostart = true
+
+[node name="HUDScore" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 200.0
+offset_top = 60.0
+offset_right = 200.0
+offset_bottom = 60.0
+script = ExtResource("53_hud_score_script")
+
+[node name="SoundManager" type="Node" parent="."]
+script = ExtResource("54_sound_manager")
+
+[node name="GameManager" type="Node" parent="."]
+script = ExtResource("55_game_manager")
+
+[node name="LivesHUD" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 200.0
+offset_bottom = 80.0
+grow_horizontal = 0
+script = ExtResource("56_lives_hud")
+
+[node name="GameOverScreen" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("57_game_over_screen")
